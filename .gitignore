@@ -1,0 +1,17 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Renviron
+config.local.R
+/inputs/restricted/*
+!/inputs/restricted/README.md
+/outputs/
+/figures/
+*.sav
+*.zsav
+*.por
+*.dta
+*.rds
+*.rda
+*.xlsx
+*.zip
